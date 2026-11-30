@@ -1,95 +1,106 @@
-# Yashas PM
 
-### Software Engineer | Python · Backend Systems · Applied AI
+<!-- ANIMATED HEADER -->
+<p align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:064e3b,50:047857,100:10b981&height=200&section=header&text=Yashas%20PM&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Software%20Engineer%20%7C%20Python%20%7C%20Backend%20Systems%20%7C%20Applied%20AI&descAlignY=60&descSize=16" />
+</p>
 
-Building practical software solutions through backend engineering, automation, and applied AI.
+<!-- ANIMATED TYPING INTRO -->
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=900&color=10B981&center=true&vCenter=true&width=650&lines=Building+reliable+backend+systems;Exploring+Applied+AI+and+LLMs;Turning+ideas+into+working+software;Learning+%7C+Building+%7C+Improving" alt="Animated introduction" />
+</p>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin)](https://www.linkedin.com/in/yashaspm01/)
-[![Email](https://img.shields.io/badge/Email-Contact-D14836?style=flat&logo=gmail&logoColor=white)](mailto:yashaspm01@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-yashaspm01-181717?style=flat&logo=github)](https://github.com/yashaspm01)
+<p align="center">
+  <a href="https://www.linkedin.com/in/yashaspm01/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" />
+  </a>
+  <a href="mailto:yashaspm01@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+  <a href="https://github.com/yashaspm01">
+    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github" />
+  </a>
+</p>
 
 ---
 
 ## About Me
 
-I'm a Computer Science graduate interested in building reliable software, backend systems, and AI-powered applications.
-
-My interests include:
+I'm a Computer Science graduate interested in building reliable software, backend systems, automation, and AI-powered applications.
 
 - Developing backend services and REST APIs.
 - Building automation and data-driven applications.
-- Exploring machine learning, LLMs, and Retrieval-Augmented Generation (RAG).
-- Understanding system design, deployment, and production engineering.
+- Exploring Machine Learning, LLMs, and RAG architectures.
+- Learning system design, deployment, and production engineering.
 
 I believe in learning by building, experimenting, and continuously improving.
 
 ## Tech Stack
 
-**Languages**
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,java,js,fastapi,spring,postgres,mysql,redis,docker,linux,git,github,tensorflow,opencv&theme=dark" />
+</p>
 
-Python · Java · JavaScript · SQL
-
-**Backend & Databases**
-
-FastAPI · Spring Boot · PostgreSQL · MySQL · Redis
-
-**AI & Machine Learning**
-
-Scikit-learn · TensorFlow · OpenCV · LLMs · RAG
-
-**Tools & Infrastructure**
-
-Git · GitHub · Docker · Linux · GitHub Actions
+<p align="center">
+  <img src="https://img.shields.io/badge/Scikit--learn-ML-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" />
+  <img src="https://img.shields.io/badge/LLMs-Applied_AI-047857?style=flat-square" />
+  <img src="https://img.shields.io/badge/RAG-Information_Retrieval-10B981?style=flat-square" />
+</p>
 
 ## Featured Projects
 
-### 1. Fraud & Risk Operations Platform
-A backend-focused platform exploring risk scoring, compliance knowledge retrieval, and AI-assisted investigation workflows.
+### 01 — Fraud & Risk Operations Platform
 
-**Tech:** Python, FastAPI, PostgreSQL, pgvector, Scikit-learn, Docker
+A platform exploring risk scoring, compliance knowledge retrieval, and AI-assisted investigation workflows.
 
-[View Repository](https://github.com/yashaspm01/fraud-ai-platform)
+**Tech:** Python · FastAPI · PostgreSQL · pgvector · Scikit-learn · Docker
 
-### 2. LLM Gateway
-An LLM gateway project focused on reliable model interaction, including retries, circuit breakers, failover, token budgets, and observability.
+[Explore Repository](https://github.com/yashaspm01/fraud-ai-platform)
 
-**Tech:** Python, LLM APIs, Backend Engineering
+### 02 — LLM Gateway
 
-[View Repository](https://github.com/yashaspm01/llm-gateway)
+An LLM gateway focused on reliable model interaction, retries, circuit breakers, failover, token budgets, and observability.
 
-### 3. Fake Bitcoin Trap
+**Tech:** Python · LLM APIs · Backend Engineering
+
+[Explore Repository](https://github.com/yashaspm01/llm-gateway)
+
+### 03 — Fake Bitcoin Trap
+
 A quantitative experiment exploring simulated market data, trading strategies, backtesting, and performance evaluation.
 
-**Tech:** Python, Data Analysis, Quantitative Experiments
+**Tech:** Python · Data Analysis · Quantitative Experiments
 
-[View Repository](https://github.com/yashaspm01/fake-bitcoin-trap)
+[Explore Repository](https://github.com/yashaspm01/fake-bitcoin-trap)
 
-### 4. Pharmasure
+### 04 — Pharmasure
+
 A healthcare project designed to support medicine inventory management and predictive expiry alerts.
 
-**Tech:** OCR, Machine Learning, Backend Development
+**Tech:** OCR · Machine Learning · Backend Development
 
-[View Repository](https://github.com/yashaspm01/Pharmasure)
+[Explore Repository](https://github.com/yashaspm01/Pharmasure)
 
-### 5. Finger Vein Recognition
+### 05 — Finger Vein Recognition
+
 A deep learning project exploring biometric authentication using finger-vein images and Siamese neural networks.
 
-**Tech:** Python, Deep Learning, CNN, Triplet Loss
+**Tech:** Python · Deep Learning · CNN · Triplet Loss
 
-[View Repository](https://github.com/yashaspm01/Deep_learning_vein_detection-)
+[Explore Repository](https://github.com/yashaspm01/Deep_learning_vein_detection-)
 
-### 6. Personal Assistant AI
+### 06 — Personal Assistant AI
+
 An experimental project exploring personal assistant capabilities and AI-powered information retrieval.
 
-**Tech:** Python, AI, Retrieval
+**Tech:** Python · AI · Retrieval
 
-[View Repository](https://github.com/yashaspm01/personal-assistant-ai)
+[Explore Repository](https://github.com/yashaspm01/personal-assistant-ai)
 
 ---
 
 ## Currently Exploring
 
-- Machine Learning and Deep Learning fundamentals
+- Machine Learning and Deep Learning
 - Large Language Models and RAG architectures
 - AI agents and tool integration
 - Backend architecture and scalable systems
@@ -97,23 +108,34 @@ An experimental project exploring personal assistant capabilities and AI-powered
 
 ---
 
-## GitHub Statistics
+## GitHub Analytics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=yashaspm01&show_icons=true&theme=merko&hide_border=true" height="165" alt="GitHub statistics" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=yashaspm01&layout=compact&theme=merko&hide_border=true" height="165" alt="Most used languages" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=yashaspm01&show_icons=true&theme=merko&hide_border=true&bg_color=0D1117&title_color=10B981&icon_color=10B981&text_color=FFFFFF" alt="GitHub statistics" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yashaspm01&layout=compact&theme=merko&hide_border=true&bg_color=0D1117&title_color=10B981&text_color=FFFFFF" alt="Most used languages" />
+</p>
+
+<p align="center">
+  <img width="95%" src="https://streak-stats.demolab.com?user=yashaspm01&theme=merko&hide_border=true&background=0D1117&ring=10B981&fire=10B981&currStreakLabel=10B981" alt="GitHub contribution streak" />
 </p>
 
 ---
 
 ## Connect With Me
 
-- **LinkedIn:** [linkedin.com/in/yashaspm01](https://www.linkedin.com/in/yashaspm01/)
-- **Email:** [yashaspm01@gmail.com](mailto:yashaspm01@gmail.com)
-- **GitHub:** [github.com/yashaspm01](https://github.com/yashaspm01)
-
----
+<p align="center">
+  <a href="https://www.linkedin.com/in/yashaspm01/">LinkedIn</a>
+  &nbsp; • &nbsp;
+  <a href="mailto:yashaspm01@gmail.com">Email</a>
+  &nbsp; • &nbsp;
+  <a href="https://github.com/yashaspm01">GitHub</a>
+</p>
 
 <p align="center">
   <i>Learn continuously. Build consistently. Improve every day.</i>
+</p>
+
+<!-- ANIMATED FOOTER -->
+<p align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:064e3b,50:047857,100:10b981&height=110&section=footer" />
 </p>
