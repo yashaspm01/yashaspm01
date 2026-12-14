@@ -1,4 +1,4 @@
-## Selected work
+
 
 <div align="center">
 
@@ -6,7 +6,7 @@
   <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=yashaspm01"><img src="https://www.gitskins.com/api/section/hero?username=yashaspm01&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F135396807%3Fu%3Dd023924a4398fa914c7d5419a662941ac8538b9f%26v%3D4" alt="yashaspm01 hero visual" /></a>
 </p>
 
-<p><b>Freelance developer or consultant</b></p>
+<p><b>Backend developer or SDE</b></p>
 
 </div>
 
